@@ -15,6 +15,8 @@
 MapVina Navigation SDK for Android (and KMP)
 =============================================
 
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.mapvina.navigation/navigation-core?label=navigation-core)](https://central.sonatype.com/artifact/io.github.mapvina.navigation/navigation-core)
+
 The Mapvina Navigation SDK for Android is built on a fork of the [Mapbox Navigation SDK v0.19](https://github.com/flitsmeister/flitsmeister-navigation-android/tree/v0.19.0) which is built on top of the [Mapbox Directions API](https://www.mapbox.com/directions) and contains the logic needed to get timed navigation instructions.
 
 With this SDK you can implement turn-by-turn navigation in your own Android app while hosting your Map tiles and Directions API.
@@ -45,7 +47,7 @@ All issues are covered with this SDK.
 
 - We completely removed the UI part from the SDK so it will only contain the logic for navigation and not the visuals.
 - We upgraded the [Mapbox Maps SDK for Android](https://github.com/mapbox/mapbox-gl-native/tree/master/platform/android) to [MapVina Native for Android](https://github.com/mapvina/mapvina-native/tree/main/platform/android) version 9.4.0.
-- We upgraded the [NavigationRoute](https://github.com/flitsmeister/flitsmeister-navigation-android/blob/master/libandroid-navigation/src/main/java/com/mapbox/services/android/navigation/v5/navigation/NavigationRoute.java#L425) 
+- We upgraded the [NavigationRoute](https://github.com/flitsmeister/flitsmeister-navigation-android) 
  with the possibility to add an interceptor to the request.
 - We changed the [locationLayerPlugin](https://github.com/mapbox/mapbox-plugins-android) to the [location component](https://docs.mapbox.com/android/api/map-sdk/8.5.0/com/mapbox/mapboxsdk/location/LocationComponent.html)
 - We updated the logic around the implementation of the locationEngine so it can be used with the new locationEngine from the [Mapbox SDK](https://github.com/mapbox/mapbox-gl-native/tree/master/platform/android).
